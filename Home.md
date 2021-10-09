@@ -10,5 +10,9 @@ On clicking on the register button the user is asked to enter the information in
 
 ![](https://github.com/jain13tushar/Enotes-Project/blob/main/Images/RegisterPage.png)
 
+If the registration is successful then the user is prompted a message that Registration Successful and for Login user is asked to click on the message
+
+![](https://github.com/jain13tushar/Enotes-Project/blob/main/Images/RegisterSuccessfulPage.png)
+
 
 
