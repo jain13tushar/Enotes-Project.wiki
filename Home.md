@@ -4,15 +4,19 @@ This wiki provides the detailed information on the workflows that can be perform
 
 As soon as we build and run the project we see a homepage where an existing user can log in and a new user can register.
 
-![](https://github.com/jain13tushar/Enotes-Project/blob/main/Images/HomePage.png)
+![Image](https://github.com/jain13tushar/Enotes-Project/blob/main/Images/HomePage.png)
 
-On clicking on the register button the user is asked to enter the information in the below page
+On clicking on the register button the user is asked to enter the information in the below page.
 
-![](https://github.com/jain13tushar/Enotes-Project/blob/main/Images/RegisterPage.png)
+![Image](https://github.com/jain13tushar/Enotes-Project/blob/main/Images/RegisterPage.png)
 
-If the registration is successful then the user is prompted a message that Registration Successful and for Login user is asked to click on the message
+If the registration is successful then the user is prompted a message that Registration Successful and for Login user is asked to click on the message.
 
-![](https://github.com/jain13tushar/Enotes-Project/blob/main/Images/RegisterSuccessfulPage.png)
+![Image](https://github.com/jain13tushar/Enotes-Project/blob/main/Images/RegisterSuccessfulPage.png)
+
+Once the user click on the message then the user is redirected to Login Page.
+
+![](https://github.com/jain13tushar/Enotes-Project/blob/main/Images/LoginPage.png)
 
 
 
